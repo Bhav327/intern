@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+.env
+backend/uploads/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ML data and private uploads
+AI/Models/*.pkl
+AI/Models/*.joblib
+AI/VectorDB/*
+!AI/VectorDB/README.md
+AI/TrainingData/*
+!AI/TrainingData/README.md
+Data/*
+!Data/README.md

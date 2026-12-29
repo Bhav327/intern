@@ -1,0 +1,2 @@
+import { Sparkles, LogOut, UserRound } from 'lucide-react'
+export default function Topbar({ user, onLogout }) { return <header className="topbar"><div className="brand"><span className="brand-icon"><Sparkles size={20}/></span><span>InternPilot <b>AI</b></span></div><div className="user-area"><span className="user-chip"><UserRound size={16}/>{user?.full_name || 'Student'}</span><button className="logout" onClick={onLogout}><LogOut size={16}/> Logout</button></div></header> }

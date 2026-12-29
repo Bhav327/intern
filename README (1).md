@@ -1,0 +1,2 @@
+# Kubernetes deployment
+Create Kubernetes Deployment and Service manifests for the backend, frontend, and PostgreSQL (or use a managed database) before deployment. Store SECRET_KEY and database credentials in Kubernetes Secrets, not in source control. Configure persistent storage for uploads and database data, TLS ingress, health probes, resource limits, and backups. The Docker Compose setup is the ready-to-run local container option for this MVP.
